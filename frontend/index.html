@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NeuroTrauma Ecuador - Telemedicina</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <img src="logo.png" alt="NeuroTrauma Ecuador" class="logo" />
+      <h1>NeuroTrauma Ecuador</h1>
+      <h2>Atención médica en Neurocirugía desde donde estés</h2>
+      <p><strong>Dr. Néstor Palma M. – Neurocirujano</strong></p>
+    </header>
+
+    <main>
+      <section class="intro">
+        <h3>Cuidamos de ti sin que tengas que desplazarte</h3>
+        <p>Sabemos que tu salud no puede esperar. A través de nuestra plataforma de <strong>telemedicina</strong>, podrás recibir atención especializada, aclarar tus dudas y obtener orientación profesional desde la comodidad y seguridad de tu hogar.</p>
+      </section>
+
+      <section class="services">
+        <h3>Nuestros servicios</h3>
+        <div class="card">
+          <h4>Teleconsulta médica</h4>
+          <p>Evaluación directa con el Dr. Néstor Palma, ideal para síntomas recientes o controles de seguimiento.</p>
+          <p class="price">$39.99</p>
+        </div>
+        <div class="card">
+          <h4>Segunda opinión médica</h4>
+          <p>Si ya tienes un diagnóstico o estudios, recibirás una valoración detallada y recomendaciones personalizadas.</p>
+          <p class="price">$59.99</p>
+        </div>
+        <p>Después de tu cita, recibirás un <strong>informe clínico digital</strong> con el resumen y las indicaciones médicas.</p>
+      </section>
+
+      <section class="form-section">
+        <h3>Agenda tu consulta en línea</h3>
+        <form id="consultaForm">
+          <label>Nombre completo:</label>
+          <input type="text" name="nombre" required />
+
+          <label>Correo electrónico:</label>
+          <input type="email" name="email" required />
+
+          <label>Tipo de servicio:</label>
+          <select name="servicio" required>
+            <option value="teleconsulta">Teleconsulta — $39.99</option>
+            <option value="segunda_opinion">Segunda Opinión — $59.99</option>
+          </select>
+
+          <label>Mensaje o motivo de la consulta:</label>
+          <textarea name="mensaje" rows="4"></textarea>
+
+          <button type="submit">Solicitar cita</button>
+        </form>
+      </section>
+
+      <section class="pagos">
+        <h3>Formas de pago</h3>
+        <p>Puedes elegir cómo pagar tu consulta:</p>
+        <ul>
+          <li>💳 Con <strong>tarjeta de crédito o débito</strong> (pago en línea seguro).</li>
+          <li>🏦 O mediante <strong>transferencia bancaria</strong> a:</li>
+        </ul>
+        <div class="banco">
+          Banco Guayaquil<br>
+          Ahorros Nº <strong>0028304981</strong><br>
+          Titular: <strong>Palma Moreno Néstor Jamil</strong><br>
+          CI: <strong>1312320227</strong>
+        </div>
+      </section>
+
+      <section class="comprobante">
+        <h3>Si realizas transferencia</h3>
+        <p>Adjunta tu comprobante de pago y recibirás la confirmación de tu cita por correo electrónico.</p>
+        <input type="file" name="comprobante" />
+      </section>
+
+      <section class="contacto">
+        <h3>Contacto</h3>
+        <p>📧 <a href="mailto:drnestorpalma@hotmail.com">drnestorpalma@hotmail.com</a></p>
+        <p>🕐 Atención: Lunes a viernes, 08h00 a 18h00</p>
+        <p><em>NeuroTrauma Ecuador — tu salud neurológica en buenas manos.</em></p>
+      </section>
+    </main>
+
+    <footer>
+      © 2025 NeuroTrauma Ecuador | Dr. Néstor Palma M. – Neurocirujano<br>
+      “Escucharte, orientarte y cuidarte, dondequiera que estés.”
+    </footer>
+  </body>
+</html>
